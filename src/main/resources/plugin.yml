@@ -1,0 +1,8 @@
+name: BloodSMP
+version: 1.0
+main: com.bloodsmp.BloodSMP
+api-version: 1.21
+commands:
+  blood:
+    description: Check your blood meter
+    usage: /blood
